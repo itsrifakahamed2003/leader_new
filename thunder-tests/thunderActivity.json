@@ -1,0 +1,130 @@
+[
+    {
+        "_id": "a9351647-87e9-43a0-b2bc-fdfc90ec6791",
+        "colId": "history",
+        "containerId": "",
+        "name": "http://localhost:4000/api/product/add",
+        "url": "http://localhost:4000/api/product/add",
+        "method": "GET",
+        "sortNum": 0,
+        "created": "2026-06-01T09:42:35.909Z",
+        "modified": "2026-06-01T09:43:48.967Z",
+        "headers": [],
+        "body": {
+            "type": "formdata",
+            "raw": [],
+            "form": [
+                {
+                    "name": "name",
+                    "value": "testing name"
+                },
+                {
+                    "name": "description",
+                    "value": "testing desc"
+                },
+                {
+                    "name": "price",
+                    "value": "10"
+                },
+                {
+                    "name": "bestseller",
+                    "value": "true"
+                },
+                {
+                    "name": "category",
+                    "value": "Men"
+                },
+                {
+                    "name": "subCategory",
+                    "value": "Topwear"
+                },
+                {
+                    "name": "sizes",
+                    "value": "[\"M\"]"
+                }
+            ],
+            "files": [
+                {
+                    "name": "image1",
+                    "value": "../frontend/src/assets/p_img2_1.png"
+                },
+                {
+                    "name": "image2",
+                    "value": "../frontend/src/assets/p_img2_2.png"
+                },
+                {
+                    "name": "image3",
+                    "value": "../frontend/src/assets/p_img2_3.png"
+                },
+                {
+                    "name": "image4",
+                    "value": "../frontend/src/assets/p_img2_4.png"
+                }
+            ]
+        }
+    },
+    {
+        "_id": "d7c72970-8a69-4947-81ed-2fbdaa74670e",
+        "colId": "history",
+        "containerId": "",
+        "name": "http://localhost:4000/api/product/add",
+        "url": "http://localhost:4000/api/product/add",
+        "method": "POST",
+        "sortNum": 0,
+        "created": "2026-06-01T09:45:19.412Z",
+        "modified": "2026-06-01T13:42:55.472Z",
+        "headers": [],
+        "body": {
+            "type": "formdata",
+            "raw": [],
+            "form": [
+                {
+                    "name": "name",
+                    "value": "testing name"
+                },
+                {
+                    "name": "description",
+                    "value": "testing desc"
+                },
+                {
+                    "name": "price",
+                    "value": "10"
+                },
+                {
+                    "name": "bestseller",
+                    "value": "true"
+                },
+                {
+                    "name": "category",
+                    "value": "Men"
+                },
+                {
+                    "name": "subCategory",
+                    "value": "Topwear"
+                },
+                {
+                    "name": "sizes",
+                    "value": "[\"M\"]"
+                }
+            ],
+            "files": [
+                {
+                    "name": "image0",
+                    "value": "../frontend/src/assets/p_img2_1.png"
+                },
+                {
+                    "name": "image1",
+                    "value": "../frontend/src/assets/p_img2_2.png"
+                },
+                {
+                    "name": "image2",
+                    "value": "../frontend/src/assets/p_img2_3.png"
+                },
+                {
+                    "name": "image3",
+                    "value": "../frontend/src/assets/p_img2_4.png"
+                }
+            ]
+        }
+    }
+]
